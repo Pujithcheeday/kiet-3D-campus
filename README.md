@@ -14,3 +14,6 @@ Use Python 3.9 or later from this folder. No extra packages are required.
 4. Run `python -m http.server 8000 --directory dist` and open http://localhost:8000/ to test. Upload the generated index.html for updates.
 
 Campus paths and water connections are estimates. The optional satellite layer requests external Esri imagery. The ZIP does not include third-party satellite tiles.
+
+live deployment
+kiet-3d-campus.vercel.app
