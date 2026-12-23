@@ -15,5 +15,6 @@ Use Python 3.9 or later from this folder. No extra packages are required.
 
 Campus paths and water connections are estimates. The optional satellite layer requests external Esri imagery. The ZIP does not include third-party satellite tiles.
 
-live deployment
+live deployment<br>
+
 kiet-3d-campus.vercel.app
